@@ -1,0 +1,39 @@
+*{
+    margin: auto;
+    padding: 0%;
+    box-sizing:border-box;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #faebd7;
+    color: teal;
+    text-align: center;
+    padding: 20px;
+}
+img{
+    border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  margin: 5px 0;
+}
+h1{
+    color: teal;
+    margin: 5px;
+}
+nav{
+    margin-top: 10px;
+}
+nav a{
+text-decoration: none;
+  color: #4CAF50;
+  font-weight: bold;
+  margin: 0 5px;
+  transition: color 0.3s ease;
+}
+nav a:hover {
+  color: #2e7d32; /* darker green on hover */
+}
+hr {
+  margin: 5px auto;
+  width: 80%;
+  border: 1px solid #ddd;
+}
